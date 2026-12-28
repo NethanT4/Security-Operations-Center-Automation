@@ -90,3 +90,12 @@ Enabling the service ensures that TheHive starts automatically when the system b
 
 Step 5: Check TheHive Status
 sudo systemctl status thehive
+
+# To Open hive
+1. Keep the Terminal 1 tab running 
+   sudo -u cassandra /usr/sbin/cassandra -f open .
+
+2. Make sure Elasticsearch (9200) and Cassandra (9042) are listening before running 
+   sudo systemctl restart thehive.
+
+3. Open http://localhost:9000.
