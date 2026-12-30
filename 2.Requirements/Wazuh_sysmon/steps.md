@@ -11,7 +11,6 @@ Network: Bridged Adapter (or NAT Network / Host-Only so your Windows VM can reac
 Boot it, finish installing Ubuntu Server, and log in.
 
 Run these commands:
-bash
 sudo -i
 apt update && apt install -y curl
 curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh
